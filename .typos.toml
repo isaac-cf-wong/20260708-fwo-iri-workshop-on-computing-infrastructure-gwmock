@@ -18,3 +18,7 @@ extend-ignore-re = [
   # next line with potential false positive
   "(<!--|#|//)\\s*typos:ignore-next-line\\s*.*?(-->)?\\n.*",
 ]
+
+# Proper nouns that must not be "corrected".
+[default.extend-words]
+STADIUS = "STADIUS"

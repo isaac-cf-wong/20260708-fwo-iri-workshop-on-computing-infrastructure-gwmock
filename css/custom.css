@@ -137,6 +137,10 @@ body {
     border-radius: 8px;
     font-size: 0.7em;
     line-height: 1.4;
+
+    /* Light default so untokenised text (e.g. YAML keys) stays readable on the
+       dark code background — token spans keep their own monokai colors. */
+    color: #f8f8f2;
 }
 
 .reveal code {
@@ -296,7 +300,74 @@ body {
     border-radius: 0 8px 8px 0;
 }
 
-/* ===== Chrome: footer, slide number, progress ===== */
+/* ===== Org logos (fixed, bottom-right on every slide) ===== */
+
+/* Title-slide QR code (top-right). */
+
+.title-qr {
+    position: absolute;
+    top: 4px;
+    right: 0;
+    text-align: center;
+}
+
+.title-qr img {
+    width: 150px;
+    height: 150px;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+    background: transparent;
+}
+
+.title-qr .caption {
+    margin-top: 6px;
+    text-align: center;
+    font-size: 0.42em !important;
+}
+
+/* Institutional logos: title slide only, hidden elsewhere. */
+
+.org-logos {
+    position: fixed;
+    right: 48px;
+    bottom: 40px;
+    z-index: 10;
+    display: none;
+    align-items: center;
+    gap: 48px;
+}
+
+body:has(section.title-slide.present) .org-logos {
+    display: flex;
+}
+
+.org-logos img {
+    height: 84px;
+    width: auto;
+    max-width: none;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+    background: transparent;
+}
+
+/* ===== Chrome: brand, footer, slide number, progress ===== */
+
+.deck-brand {
+    position: fixed;
+    top: 16px;
+    right: 20px;
+    z-index: 10;
+}
+
+.deck-brand img {
+    width: 190px;
+    height: auto;
+    border: none;
+    box-shadow: none;
+    background: transparent;
+}
 
 .deck-footer {
     position: fixed;
