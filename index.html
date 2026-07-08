@@ -4,12 +4,12 @@
         <meta charset="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-        <title>Presentation Template</title>
+        <title>gwmock — FWO-IRI GW Workshop on Computing Infrastructure</title>
         <meta
             name="description"
-            content="A modern presentation built with reveal.js"
+            content="gwmock: A Modular Framework for Gravitational-Wave Mock Data Generation"
         />
-        <meta name="author" content="Your Name" />
+        <meta name="author" content="Isaac C. F. Wong" />
 
         <link rel="icon" type="image/x-icon" href="images/favicon.ico" />
         <link rel="stylesheet" href="node_modules/reveal.js/dist/reveal.css" />
@@ -27,34 +27,29 @@
     </head>
 
     <body>
-        <!-- Optional footer shown on every slide. Edit or remove as needed. -->
-        <div class="deck-footer">
-            Your Name | Presentation Title | Venue · Date
+        <!-- Org logos, shown bottom-right on every slide. -->
+        <div class="org-logos">
+            <img src="images/stadius-header.png" alt="STADIUS" />
+            <img
+                src="images/leuven_gravity_institute.png"
+                alt="Leuven Gravity Institute"
+            />
         </div>
 
         <div class="reveal">
             <div class="slides">
-                <!--
-          Each section loads a Markdown file via reveal.js's built-in data-markdown.
-          Use data-separator-vertical to split a single .md file into vertical slides.
-        -->
                 <section data-markdown="slides/01-title.md"></section>
-
-                <section data-markdown="slides/02-about.md"></section>
-
-                <!-- Vertical group: overview → code → math, separated by --- in the .md file -->
-                <section
-                    data-markdown="slides/03-features.md"
-                    data-separator-vertical="^---$"
-                ></section>
-
-                <!-- Vertical group: getting started → themes, separated by --- in the .md file -->
-                <section
-                    data-markdown="slides/04-getting-started.md"
-                    data-separator-vertical="^---$"
-                ></section>
-
-                <section data-markdown="slides/05-conclusion.md"></section>
+                <section data-markdown="slides/02-motivation.md"></section>
+                <section data-markdown="slides/03-mdc.md"></section>
+                <section data-markdown="slides/04-gap.md"></section>
+                <section data-markdown="slides/05-overview.md"></section>
+                <section data-markdown="slides/06-design.md"></section>
+                <section data-markdown="slides/07-pop.md"></section>
+                <section data-markdown="slides/08-signal.md"></section>
+                <section data-markdown="slides/09-noise.md"></section>
+                <section data-markdown="slides/10-infrastructure.md"></section>
+                <section data-markdown="slides/11-capabilities.md"></section>
+                <section data-markdown="slides/12-closing.md"></section>
             </div>
         </div>
 
@@ -92,6 +87,13 @@
                     RevealSearch,
                     RevealZoom,
                 ],
+            })
+
+            // Re-render KaTeX when exporting to PDF (?print-pdf)
+            Reveal.on('pdf-ready', function rerenderMath() {
+                if (window.renderMathInElement) {
+                    window.renderMathInElement(document.body)
+                }
             })
         </script>
     </body>
