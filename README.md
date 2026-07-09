@@ -7,6 +7,34 @@
 [![pre-commit](https://img.shields.io/badge/pre--commit-enabled-brightgreen?logo=pre-commit)](https://github.com/pre-commit/pre-commit)
 [![typos](https://img.shields.io/badge/spell--check-typos-brightgreen)](https://github.com/crate-ci/typos)
 
+## Event
+
+**FWO-IRI GW Workshop on Computing Infrastructure (8 July)** Wednesday, July 8,
+2026, 9:00 AM – 1:00 PM UTC Session: GW data analysis & ET methodology (9:15 AM,
+15 min talk) [Event page](https://indico.fys.kuleuven.be/event/219/) |
+[Registration](https://indico.fys.kuleuven.be/event/219/registrations/82/)
+
+### Venue
+
+QDV 01.110 Collaboratieve ruimte Musica KU Leuven, campus Arenberg III,
+Quadrivium Celestijnenlaan 200, Heverlee
+
+### Remote access
+
+[Microsoft Teams](https://teams.microsoft.com/meet/335345877050925?p=ZdS8MHAhYfEpHEXJDR)
+
+### About the workshop
+
+In Flanders, investments related to the Einstein Telescope (ET) have increased
+recently. Research in this quickly developing new field takes place at numerous
+Flemish universities and institutes. A large community of scientists is actively
+working on a multitude of groundbreaking scientific and technological challenges
+related to the Einstein Telescope.
+
+This workshop pertains to Data Analytics and Computing, covering
+gravitational-wave data analysis, simulation, real-time data processing, and
+related computing infrastructure for the Einstein Telescope era.
+
 ## Abstract
 
 Realistic simulated data play an increasingly important role in the development,
